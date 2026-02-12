@@ -1,0 +1,52 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.box{
+    width: 600px;
+    height: 500px;
+    border: 1px solid black;
+    margin: 20px auto;
+}
+
+.item{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    background-color: #999;
+    line-height: 80px;
+}
+.static{
+    background-color: violet;
+    position: static;
+}
+.relative{
+    background-color: blue;
+    position: relative;
+    top: 30px;
+    left: 15px;
+}
+.absolute{
+    background-color: pink;
+    position: absolute;
+}
+.fixed{
+    background-color: red;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}
+.lorem1{
+    height: 100vh;
+}
+.lorem2{
+    height: 100vh;
+}
+.lorem3{
+    height: 100vh;
+}

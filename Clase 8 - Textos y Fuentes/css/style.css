@@ -1,0 +1,39 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+@font-face {
+  font-family: 'NSW';
+  src: url("../imagenes/static/EduNSWACTCursive-Regular.ttf") format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+.section1{
+    font-family: "NSW", sans-serif;
+    width: 400px;
+    height: 500px;
+    border: 1px solid black;
+    background: #90e0ef;
+    margin: auto; /*Centra el section ojo*/
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    /* gap: 20px; */
+    padding: 20px;
+    /* font-size: 30px;  tamaño texto*/
+}
+
+.titulo1{
+    color: #03045e;
+    font-size: 30px;
+}
+
+.texto1{
+    color: #0077b6;
+    line-height: 20px;
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+}

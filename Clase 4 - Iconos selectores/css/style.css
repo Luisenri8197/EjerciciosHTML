@@ -1,0 +1,39 @@
+/* Personalizar los class de los íconos */
+
+/* .boton-facebook{ ESTA CONFIGURACIÓN REQUIERE MUCHO CÓDIGO
+    background-color: aqua;
+    color: bisque;
+    padding: 10px;
+    margin: 10px;
+}
+.boton-githubk{
+    background-color: black;
+    color: bisque;
+    padding: 10px;
+}
+.boton-linkedin{
+    background-color: white;
+    color: black;
+    padding: 10px;
+}
+.boton-discord{
+    background-color: red;
+    color: bisque;
+    padding: 10px;
+}
+.boton-slack{
+    background-color: blueviolet;
+    color: bisque;
+    padding: 10px;
+} */
+
+/* LA IDEA ES AGRUPAR CÓDIGO */
+
+/* [class*="fa-"]{
+    background-color: aqua;
+} */
+
+/* Ahora con HREF */
+    [href=".com"]{
+        background-color: rgb(216, 16, 16);
+    }

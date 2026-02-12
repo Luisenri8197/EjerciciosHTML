@@ -1,0 +1,45 @@
+*{
+    margin: 0px; /* quitar el margen predeterminado del navegador*/
+}
+
+/* .texto1 {
+    background-color: blue;
+    color: red;
+    width: 400px;
+    height: 100px; Alto del atributo, no se modifica normalmente
+    padding: 20px 30px; Margen del texto con relación al fondo - Alto, derecha, bajo e Izquierda
+    margin: 10px; espacio entre una etiqueta y otra
+    text-align: center;
+    border: 10px solid green;
+}
+.texto2 {
+    background-color: red;
+    color: beige;
+    width: 400px;
+    padding: 20px 30px;
+    margin: 10px;
+    text-align: center;
+    border: 10px solid magenta;
+} */
+
+.titulo{
+    background-color: blue;
+    color: red;
+    width: 400px;
+    /* height: 100px; Alto del atributo, no se modifica normalmente*/
+    padding: 20px 30px; /*Margen del texto con relación al fondo - Alto, derecha, bajo e Izquierda*/
+}
+.padding {
+    display: inline-block;
+    background-color: red;
+    color: beige;
+    padding: 20px 30px 20px 30px;
+    margin: 50px;
+    text-align: center;
+    border: 1px solid black;
+    transition: padding 0.5s ease;
+}
+
+.padding:hover{
+    padding: 40px;
+}

@@ -1,0 +1,75 @@
+/* h1{  Monidificación de un titulo con css
+    color: aqua;
+    background-color: blanchedalmond;
+} */
+
+/* *{  SELECTOR PARA TODO EL TEXTO
+    color: rgb(172, 104, 27);
+} */
+
+/* #parrafonum1{ SELECTOR PARA ID
+    color: red;
+} */
+
+/* .header{ SELECTOR PARA CLASS
+    color: coral;
+} */
+
+/* p{ SELECTOR PARA PARRAFOS Y CON LA H PARA TITULOS
+    color: blue;
+} */
+
+/* .titulo1{ SELECTOR UTILZIADO ANTERIORMENTE
+    color: red;
+}
+
+.parrafo{
+    color: blue;
+} */
+
+/* SELECTOR AGRUPADO */
+/* .titulo1, .parrafo, .titulo3{
+    color: yellowgreen;
+} */
+
+/* .titulo.titulo3{ SELECTOR PARA UN TITULO EN ESPECIFICO
+    color: blueviolet;
+} */
+
+/* .titulo{ SELECTOR MULTIPLE
+    color: yellow;
+} */
+
+/* .principal{ SELECTOR MODIFICA TODO LO QUE TENGA DENTRO EL PADRE
+    color: red;
+} */
+
+/* .principal>.sobre-nosotros{ Selector para sección hija sin los nietos
+    color: blueviolet;
+} */
+
+/* Selectores de atributos
+[class]{
+    background-color: brown;
+    color: aquamarine;
+} */
+
+/* También aplica para una etiqueta en específico
+a[class]{
+    background-color: antiquewhite;
+    color: beige;
+}
+p[class]{
+    background-color: black;
+    color: beige;
+} */
+
+/* Selectores hermanos (hermano adyacente y hermano general)*/
+
+/* .menu ~ li{ selectos hermano general
+    background-color: violet;
+} */
+
+/* .menu + li{ Selector hermano adyacente
+    background-color: aqua;
+} */
